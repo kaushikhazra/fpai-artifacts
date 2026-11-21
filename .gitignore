@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ruff_cache/
+
+# Scratch and throwaway work
+.tmp/
+tmp/
+temp*
+*temp
+
+# Personal Claude Code settings never ship
+.claude/settings.local.json
+
+# OS
+Thumbs.db
+desktop.ini
