@@ -1,0 +1,9 @@
+section { padding:128px; background:#15161A; font-family:'Inter', Arial, sans-serif; color:#C9CCD3; }
+.eyebrow { font-size:32px; color:#E8A54B; margin:0 0 24px 0; letter-spacing:2px; }
+.title { font-family:'Space Grotesk', Arial, sans-serif; font-size:120px; color:#F4F2EC; margin:0; line-height:1.05; }
+.sub { font-size:44px; color:#C9CCD3; margin:40px 0 0 0; }
+.flow { display:flex; gap:32px; margin-top:96px; align-items:center; }
+.step { border:3px solid #E8A54B; border-radius:16px; padding:24px 32px; }
+.step p { font-size:32px; color:#F4F2EC; margin:0; }
+section.full { padding:0; background:#F5F0E3; }
+.arrow { font-size:44px; color:#E8A54B; margin:0; }
