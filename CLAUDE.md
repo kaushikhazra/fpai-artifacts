@@ -18,6 +18,7 @@ fpai-artifacts/
 | Project | What it is |
 |---|---|
 | `ai-painter/` | An agent that draws in Microsoft Paint with the real mouse and keyboard |
+| `exchanging-style/` | A record of how an AI learned one person's hand-drawn style: pages, legend, how it read them, what it made. Knowledge, not code |
 
 ## Working here
 

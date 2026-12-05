@@ -1,0 +1,43 @@
+<section id="legend" class="full">
+<svg aria-label="The user's legend: oval is a concept or target, box is a step, solid arrow is a direct relation, dashed arrow is an indirect relation, boxes with a block arrow mean ongoing or moving" width="1920" height="1080" viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg" font-family="Caveat, 'Comic Sans MS', cursive" fill="none" stroke="#2A2522" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+<defs>
+<pattern id="h2" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="12" stroke="#2A2522" stroke-width="3"/></pattern>
+<marker id="a2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10" fill="none" stroke="#2A2522" stroke-width="2"/></marker>
+</defs>
+<rect x="0" y="0" width="1920" height="1080" fill="#F5F0E3" stroke="none"/>
+<g fill="#2A2522" stroke="none"><text x="160" y="150" font-size="72">My legend</text></g>
+<path d="M156 170 Q330 162 480 168"/>
+
+<ellipse cx="420" cy="290" rx="150" ry="56"/>
+<g fill="#2A2522" stroke="none" font-size="46"><text x="680" y="306">=  Concept or Target</text></g>
+
+<rect x="270" y="384" width="300" height="80"/>
+<g fill="#2A2522" stroke="none" font-size="46"><text x="680" y="440">=  Step (in between)</text></g>
+<rect x="270" y="494" width="300" height="80"/><rect x="278" y="574" width="300" height="14" fill="url(#h2)" stroke="none"/><rect x="570" y="502" width="14" height="86" fill="url(#h2)" stroke="none"/>
+<g fill="#2A2522" stroke="none" font-size="46"><text x="680" y="550">=  Important step</text></g>
+
+<path d="M270 640 H570" marker-end="url(#a2)"/>
+<g fill="#2A2522" stroke="none" font-size="46"><text x="680" y="656">=  Direct relation</text></g>
+
+<path d="M270 760 H570" stroke-dasharray="14 14" marker-end="url(#a2)"/>
+<g fill="#2A2522" stroke="none" font-size="46"><text x="680" y="776">=  Indirect relation</text></g>
+
+<rect x="270" y="860" width="40" height="56"/><rect x="324" y="860" width="40" height="56"/><path d="M380 872 H500 V846 L570 888 L500 930 V904 H380 Z"/>
+<g fill="#2A2522" stroke="none" font-size="46"><text x="680" y="906">=  Ongoing or moving</text></g>
+<g fill="#2A2522" stroke="none"><text x="1180" y="150" font-size="56">In software diagrams</text></g>
+<path d="M1180 270 H1420" marker-start="url(#a2)" marker-end="url(#a2)"/>
+<g fill="#2A2522" stroke="none" font-size="44"><text x="1450" y="284">= talks both ways</text></g>
+<path d="M1300 340 V460" stroke-dasharray="14 18" stroke-width="3"/>
+<g fill="#2A2522" stroke="none" font-size="44"><text x="1450" y="414">= system boundary</text></g>
+<rect x="1180" y="500" width="240" height="90" stroke-dasharray="6 12"/>
+<g fill="#2A2522" stroke="none" font-size="44"><text x="1450" y="560">= external system</text></g>
+<rect x="1250" y="630" width="70" height="90"/><path d="M1250 700 H1320"/><circle cx="1285" cy="710" r="5"/>
+<g fill="#2A2522" stroke="none" font-size="44"><text x="1450" y="690">= phone</text></g>
+<rect x="1255" y="760" width="60" height="110"/>
+<g fill="#2A2522" stroke="none" font-size="44"><text x="1450" y="824">= server</text></g>
+<path d="M1240 920 V980 A45 14 0 0 0 1330 980 V920"/><ellipse cx="1285" cy="920" rx="45" ry="14"/>
+<g fill="#2A2522" stroke="none" font-size="44"><text x="1450" y="964">= database</text></g>
+<g fill="#2A2522" stroke="none" font-size="40"><text x="160" y="1010">No shadows in a software diagram</text></g>
+</svg>
+<aside>The user's legend, from the handwritten pages, 4 Dec 2026. Shadow = an important step, the one under discussion; plain = a step in between. Software diagrams take no shadows.</aside>
+</section>
