@@ -9,6 +9,7 @@ One folder per project. A project's folder never moves; when a later episode con
 |---|---|---|
 | [`ai-painter`](ai-painter/) | An AI agent that draws in Microsoft Paint with the real mouse: shapes, a tree, a forest | [AI Painter: My AI Taught Another AI to Draw in Microsoft Paint](https://youtu.be/mWllfOkf2VI) |
 | [`exchanging-style`](exchanging-style/) | How an AI learned to read one person's hand-drawn pages: the pages, the user's legend, how the AI read them, and what it made | Exchanging Style (link to follow) |
+| [`ai-editor`](ai-editor/) | A personal news editor: an AI that reads the news for one reader, scores each story against their taste, and shows the best as quest cards | AI Editor (link to follow) |
 
 Each project stands on its own. If you want two of them to work together, ask your own AI agent to join them.
 
