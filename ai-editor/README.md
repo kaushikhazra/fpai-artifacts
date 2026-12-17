@@ -36,6 +36,7 @@ Every fact on a card comes from a page the AI actually opened. Each story keeps 
 | [`reader_profile.py`](reader_profile.py) | Adds topics, computes the taste, scores a story, records a reaction |
 | [`build_deck.py`](build_deck.py), [`deck.py`](deck.py) | Turn a research file into a deck, and list or score the cards in it |
 | [`research/`](research/) | The day's research, with the evidence for every story |
+| [`SKILL.md`](SKILL.md) | The folder as a skill: steps an AI agent follows to set up, build the user's profile, research, build the deck and take reactions |
 | [`CLAUDE.md`](CLAUDE.md) | How an AI should work in this folder |
 
 ## Run it
@@ -48,6 +49,10 @@ python -m venv .venv
 ```
 
 Then open `http://127.0.0.1:8765/deck.html`. The first run downloads a small embedding model (`BAAI/bge-small-en-v1.5`, CPU only) into `~/.ai-editor/models`; set `AI_EDITOR_MODEL_CACHE` to put it elsewhere.
+
+## Use it as a skill
+
+Copy this folder into a `.claude/skills/` folder (so you have `.claude/skills/ai-editor/SKILL.md`) and ask your agent for your news deck. `SKILL.md` tells it what to do when you ask for the deck, react to a card, or add an interest.
 
 ## Make it yours
 

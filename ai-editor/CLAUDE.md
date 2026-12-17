@@ -4,6 +4,7 @@ A skill that finds news for one reader and shows it as fantasy quest cards.
 
 | File | What it is |
 |---|---|
+| `SKILL.md` | The folder as a skill: the steps to set up, build the profile, research, build the deck, take reactions. Written for any agent; keep it in step with the scripts |
 | `card.html` | The quest card design, SVG and CSS only. Rarity is `data-rarity` on `.card`: common, uncommon, rare, legendary |
 | `profile.json` | The reader's profile: `explicit` topics (likes and dislikes, each with a vector) and `implicit` (step, vector, reaction log) |
 | `reader_profile.py` | Adds/updates topics, computes the taste, scores a story, records a reaction to a card (`react <n> like\|dislike`) |
