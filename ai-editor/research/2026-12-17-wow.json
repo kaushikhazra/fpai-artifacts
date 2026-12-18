@@ -1,0 +1,241 @@
+{
+  "date": "2026-12-17",
+  "group": "wow",
+  "stories": [
+    {
+      "headline": "Eclipse slips to mid-February; Midnight's story ends there",
+      "description": "Executive Producer Ion Hazzikostas says Eclipse moves from late January to mid-February, likely the 16th, subject to change. No content is being added; the extra time goes to polish. After Eclipse concludes Midnight's story, Blizzard plans a full reveal of The Last Titan.",
+      "source_name": "Blizzard (World of Warcraft News)",
+      "url": "https://worldofwarcraft.blizzard.com/en-us/news/24317870",
+      "date": "2026-12-14",
+      "category": "wow-lore",
+      "also_covered_by": [
+        "https://worldofwarcraft.blizzard.com/ko-kr/news/24317870",
+        "https://blizzardwatch.com/2026/12/14/blizzard-watch-weekly-looking-forward-to-a-quiet-holiday-season/"
+      ],
+      "figure": {
+        "title": "Eclipse target date",
+        "stat": "Feb 16",
+        "label": "likely; subject to change"
+      },
+      "evidence": "aim for a mid-February release (likely the 16th, subject to change) ... not long after Eclipse and the conclusion of Midnight's story ... we'll be pulling back the curtain for a full reveal of The Last Titan"
+    },
+    {
+      "headline": "WoW Forever short story follows Blackthorne, the Wild King",
+      "description": "Blizzard released 'The Road to Eternity', a WoW Forever short story told by Wild King Blackthorne, leader of the forces occupying Hyjal Summit. Jonathan Maberry wrote it and Robbie Daymond narrates. It arrived days before the new Hyjal raids opened.",
+      "source_name": "Warcraft Tavern",
+      "url": "https://www.warcrafttavern.com/forever/news/new-short-story-for-wow-forever-the-road-to-eternity/",
+      "date": "2026-12-07",
+      "category": "wow-lore",
+      "also_covered_by": [
+        "https://kami-labs.fr/en/wow-forever/nouvelle-noirepine-blackthorne-wow-forever/"
+      ],
+      "figure": {
+        "type": "cast",
+        "title": "Who made the tale",
+        "center": "The Road to Eternity",
+        "around": [
+          {
+            "role": "told by",
+            "name": "Wild King Blackthorne"
+          },
+          {
+            "role": "written by",
+            "name": "Jonathan Maberry"
+          },
+          {
+            "role": "narrated by",
+            "name": "Robbie Daymond"
+          },
+          {
+            "role": "his forces hold",
+            "name": "Hyjal Summit"
+          },
+          {
+            "role": "for",
+            "name": "WoW Forever"
+          }
+        ]
+      },
+      "evidence": "charismatic leader Blackthorne rallies his followers with promises of destiny, freedom, and eternal life."
+    },
+    {
+      "headline": "December Trading Post adds the Whaletested Crest-Horn mount",
+      "description": "The December 2026 Trading Post brings the new Whaletested Crest-Horn mount and the returning Kalu'ak Crest-Horn, each 500 Trader's Tender. Winter ensembles are on offer too. The Traveler's Log bonus reward is the Seafarer's Winter Collection ensemble.",
+      "source_name": "Blizzard Watch",
+      "url": "https://blizzardwatch.com/2026/12/02/wow-trading-post-december-2026/",
+      "date": "2026-12-02",
+      "category": "wow-items",
+      "also_covered_by": [
+        "https://buyboost.com/news/wow/december-2026-trading-post"
+      ],
+      "figure": {
+        "title": "December Trading Post",
+        "stat": "500",
+        "label": "Trader's Tender per mount"
+      },
+      "evidence": "Mounts (both 500 Trader's Tender): \"Whaletested Crest-Horn\" (new), \"Kalu'ak Crest-Horn\" (returning)"
+    },
+    {
+      "headline": "Patch 12.1.7 brings 12 new mounts, including a Winter Veil ride",
+      "description": "Method lists 12 new mounts in Patch 12.1.7: ten from the Talebound store, one from Turbulent Timeways and one from Winter Veil. Talebound mounts cost 2,000 to 3,000 Bound Silver. The page says Winterrrgl's Pine-Powered Candy Cane Contraption is a Winter Veil reward, without saying how it is earned.",
+      "source_name": "Method.gg",
+      "url": "https://www.method.gg/guides/all-of-the-new-mounts-in-wow-midnight-patch-12-1-7",
+      "date": "2026-12-01",
+      "category": "wow-items",
+      "also_covered_by": [
+        "https://worldofwarcraft.blizzard.com/news/24317867"
+      ],
+      "figure": {
+        "title": "New mounts in 12.1.7",
+        "unit": "",
+        "bars": [
+          {
+            "label": "Talebound",
+            "value": 10
+          },
+          {
+            "label": "Turbulent Timeways",
+            "value": 1
+          },
+          {
+            "label": "Winter Veil",
+            "value": 1
+          }
+        ]
+      },
+      "evidence": "Winterrrgl's Pine-Powered Candy Cane Contraption is a new mount that is a reward from the Winter Veil World Event."
+    },
+    {
+      "headline": "WoW Forever's first raids open: Barrow Deeps, Hyjal, Onyxia",
+      "description": "WoW Forever's first three raids opened December 9 at 3pm Pacific. Barrow Deeps (10 players) and Hyjal Summit (20 players) are new level 60 raids with no attunement. Onyxia's Lair stays a 40-player raid and is the only one that needs attunement.",
+      "source_name": "Blizzard Watch",
+      "url": "https://blizzardwatch.com/2026/12/03/the-first-three-world-of-warcraft-forever-raids-launch-on-december-9-heres-where-to-find-the-entrances/",
+      "date": "2026-12-09",
+      "category": "wow-raids",
+      "also_covered_by": [
+        "https://www.warcrafttavern.com/forever/news/wow-forevers-first-raids-are-now-live/"
+      ],
+      "figure": {
+        "type": "bars",
+        "title": "Raid group size (players)",
+        "unit": "",
+        "bars": [
+          {
+            "label": "Barrow Deeps",
+            "value": 10
+          },
+          {
+            "label": "Hyjal Summit",
+            "value": 20
+          },
+          {
+            "label": "Onyxia's Lair",
+            "value": 40
+          }
+        ],
+        "note": "Opened Dec 9, 3pm Pacific; only Onyxia's Lair needs attunement"
+      },
+      "evidence": "It is a 40-player raid and unlike the other two raids in this release phase, it does have an attunement requirement."
+    },
+    {
+      "headline": "Blizzard nerfs Barrow Deeps and Hyjal Summit bosses",
+      "description": "A day after launch, hotfixes cut enemy melee damage by 25% in both new WoW Forever raids. Blizzard said early bosses did too much damage or had too much health. Chillhowl, Elder Tangleclaw, Anara Chillwind and others lost 20% health.",
+      "source_name": "Warcraft Tavern",
+      "url": "https://www.warcrafttavern.com/forever/news/barrow-deeps-hyjal-summit-raid-nerfs-wow-forever-hotfixes-for-december-10/",
+      "date": "2026-12-10",
+      "category": "wow-raids",
+      "also_covered_by": [
+        "https://wow.gg/guides/wow-forever-raid-adjustments-10-12-26"
+      ],
+      "figure": {
+        "type": "ledger",
+        "title": "December 10 hotfixes",
+        "rows": [
+          [
+            "Enemy melee damage",
+            "-25%"
+          ],
+          [
+            "Chillhowl health",
+            "-20%"
+          ],
+          [
+            "Elder Tangleclaw health",
+            "-20%"
+          ],
+          [
+            "Anara Chillwind health",
+            "-20%"
+          ]
+        ],
+        "note": "A day after the raids opened, in both new raids"
+      },
+      "evidence": "a lot of the early bosses in the raids simply do too much damage or have too much health."
+    },
+    {
+      "headline": "WoW Forever raid loot getting a stat boost",
+      "description": "Blizzard plans to raise stats on most WoW Forever raid loot so it beats pre-raid gear by more. Early bosses get better utility, and later bosses get modest item level increases. The changes were expected on December 14, and players were advised to keep the drops they already had.",
+      "source_name": "Warcraft Tavern",
+      "url": "https://www.warcrafttavern.com/forever/news/raid-gear-is-getting-buffed-in-wow-forever/",
+      "date": "2026-12-12",
+      "category": "wow-raids",
+      "also_covered_by": [
+        "https://kami-labs.fr/en/wow-forever/butin-de-raid-wow-forever-ameliore/"
+      ],
+      "figure": {
+        "type": "timeline",
+        "title": "Raid loot buff",
+        "events": [
+          {
+            "date": "Dec 12",
+            "text": "Blizzard plans higher stats on most raid loot"
+          },
+          {
+            "date": "Dec 14",
+            "text": "changes expected; keep the drops you have"
+          }
+        ],
+        "note": "Early bosses: better utility. Later bosses: modest item level increases"
+      },
+      "evidence": "We expect this work to be complete on Monday, December 14."
+    },
+    {
+      "headline": "Pirate-themed 10-player raid teased for WoW Forever",
+      "description": "A WoW Forever Podcast episode ended with a teaser for a coming 10-player raid, set somewhere that looks like Booty Bay, with pirates, parrots, water elementals and a hydra. Two new raids are on the roadmap for spring, and Warcraft Tavern says this is likely one of them.",
+      "source_name": "Warcraft Tavern",
+      "url": "https://www.warcrafttavern.com/news/future-pirate-themed-10-player-raid-teased-for-wow-forever/",
+      "date": "2026-12-03",
+      "category": "wow-raids",
+      "also_covered_by": [],
+      "figure": {
+        "type": "ledger",
+        "title": "What the teaser showed",
+        "rows": [
+          [
+            "Raid size",
+            "10 players"
+          ],
+          [
+            "Setting",
+            "resembles Booty Bay"
+          ],
+          [
+            "Seen",
+            "pirates, parrots, a hydra"
+          ],
+          [
+            "Also seen",
+            "water elementals"
+          ],
+          [
+            "Spring roadmap",
+            "2 new raids"
+          ]
+        ],
+        "note": "Warcraft Tavern: likely one of the spring raids"
+      },
+      "evidence": "pirate-themed, set in a new location that resembles Booty Bay"
+    }
+  ]
+}

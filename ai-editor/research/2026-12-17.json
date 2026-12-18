@@ -1,0 +1,519 @@
+{
+  "date": "2026-12-17",
+  "stories": [
+    {
+      "headline": "Sakana AI open-sources Sakana Code, a pluggable coding-agent harness",
+      "description": "Sakana Code is a coding-agent harness whose control loop, toolset, middleware and UI are swappable plugins, with system prompts editable from settings. Its core engine and CLI are Apache 2.0 on GitHub. It ships as a macOS desktop app and a macOS/Linux CLI, paired with the Fugu Max v2 orchestration model.",
+      "source_name": "Sakana AI",
+      "url": "https://sakana.ai/sakana-code-release/",
+      "date": "2026-12-15",
+      "category": "harness",
+      "breakthrough": true,
+      "also_covered_by": [
+        "https://github.com/diclogic/ai-daily-digest/issues/246"
+      ],
+      "figure": {
+        "type": "cast",
+        "title": "Every part is a plugin",
+        "center": "Sakana Code harness",
+        "around": [
+          {
+            "role": "plugin",
+            "name": "Control loop"
+          },
+          {
+            "role": "plugin",
+            "name": "Toolset"
+          },
+          {
+            "role": "plugin",
+            "name": "Middleware"
+          },
+          {
+            "role": "plugin",
+            "name": "UI"
+          },
+          {
+            "role": "paired model",
+            "name": "Fugu Max v2"
+          }
+        ]
+      },
+      "evidence": "Sakana Code's core engine and CLI are available on GitHub under the Apache 2.0 license. Pairing an orchestration model with an open, extensible harness turns that entire stack into a single co-evolving system."
+    },
+    {
+      "headline": "Microsoft's Bash-only Freehand harness beats first-party agent harnesses",
+      "description": "Microsoft open-sourced Freehand, a minimal Bash-only agent harness that installs from PyPI. Across five benchmarks it beat the first-party harnesses, which the coverage names as Claude Code and Codex, on average score, and cut cost per task by roughly 47 percent.",
+      "source_name": "DevOpsChat (via The New Stack)",
+      "url": "https://www.devopschat.co/articles/mainstream-harnesses-have-grown-heavy-microsoft-open-sourced-a-bash-only-agent-that-outscores-claude-code-and-codex",
+      "date": "2026-12-14",
+      "category": "harness",
+      "breakthrough": true,
+      "also_covered_by": [
+        "https://arxiv.org/abs/2612.02442"
+      ],
+      "figure": {
+        "type": "ledger",
+        "title": "Freehand at a glance",
+        "rows": [
+          [
+            "Tools",
+            "Bash only"
+          ],
+          [
+            "Installs from",
+            "PyPI"
+          ],
+          [
+            "Benchmarks",
+            "5"
+          ],
+          [
+            "Average score",
+            "beat first-party harnesses"
+          ],
+          [
+            "Cost per task",
+            "about 47% lower"
+          ]
+        ],
+        "note": "First-party harnesses, per the coverage: Claude Code and Codex"
+      },
+      "evidence": "across five benchmarks, Freehand beat the first-party harnesses on average score ... cut the cost per task by roughly 47 percent"
+    },
+    {
+      "headline": "Anthropic: strip old scaffolding from agent harnesses for new models",
+      "description": "Anthropic's playbook argues harnesses should drop structure built for older Claude models. On a support-desk benchmark, a reviewer checking every tool call raised cost per ticket about 89% with no accuracy gain. Claude Code removed over 80% of its system prompt without measurable loss, and new audit commands check prompts and harness code.",
+      "source_name": "Anthropic (claude.dev blog)",
+      "url": "https://claude.dev/blog/unhobbling-agent-harnesses/",
+      "date": "2026-12-08",
+      "category": "agentic-engineering",
+      "breakthrough": true,
+      "also_covered_by": [
+        "https://www.infoq.com/news/2026/12/anthropic-agent-harnesses/"
+      ],
+      "figure": {
+        "type": "bars",
+        "title": "Cost added per ticket, no accuracy gain",
+        "unit": "%",
+        "bars": [
+          {
+            "label": "Reviewer on every tool call",
+            "value": 89
+          },
+          {
+            "label": "Re-lookup ritual",
+            "value": 23
+          }
+        ],
+        "note": "Claude Code cut over 80% of its system prompt, no measurable loss"
+      },
+      "evidence": "On our support-desk benchmark, a reviewer that checks every tool call raised cost per ticket by ~89% and didn't improve accuracy (Figure 3)."
+    },
+    {
+      "headline": "AWS open-sources a token-cost control framework for multi-agent apps",
+      "description": "AWS released the Agent Tokenomics Framework, a reference implementation for controlling token costs in multi-agent apps on Amazon Bedrock AgentCore. It separates an application plane from a cost control plane, offers five optimization patterns, and enforces per-user, per-agent and per-session budgets with a hook before each model call.",
+      "source_name": "InfoQ",
+      "url": "https://www.infoq.com/news/2026/12/aws-tokenomics-agent/",
+      "date": "2026-12-14",
+      "category": "agentic-engineering",
+      "breakthrough": false,
+      "also_covered_by": [],
+      "figure": {
+        "type": "layers",
+        "title": "Two planes",
+        "layers": [
+          {
+            "title": "Application plane",
+            "text": "multi-agent app on Amazon Bedrock AgentCore"
+          },
+          {
+            "title": "Cost control plane, 5 patterns",
+            "text": "budgets per user, per agent and per session"
+          }
+        ],
+        "between": [
+          "a hook before each model call"
+        ],
+        "note": "AWS publishes no savings figures for the sample app"
+      },
+      "evidence": "The framework separates an application plane from a control plane. AWS publishes no savings figures for the sample app."
+    },
+    {
+      "headline": "Replit acquires Cline; the open-source agent stays Apache 2.0",
+      "description": "Replit acquired Cline, which remains open source under Apache 2.0 on GitHub while new sign-ups close and subscriptions stop renewing. Replit reported an internal evaluation in which changing only Cline's harness raised an open-weight model's Terminal-Bench 2.1 result from 77.5% to 88.8%.",
+      "source_name": "Unite.AI",
+      "url": "https://www.unite.ai/replit-acquires-cline-to-expand-enterprise-ai-deployment-options/",
+      "date": "2026-12-16",
+      "category": "harness",
+      "breakthrough": false,
+      "also_covered_by": [
+        "https://github.com/diclogic/ai-daily-digest/issues/246"
+      ],
+      "figure": {
+        "title": "Terminal-Bench 2.1, harness change only",
+        "unit": "%",
+        "bars": [
+          {
+            "label": "Before",
+            "value": 77.5
+          },
+          {
+            "label": "After",
+            "value": 88.8
+          }
+        ]
+      },
+      "evidence": "changing only the harness lifted an open-weight model's Terminal-Bench 2.1 result from 77.5% to 88.8%. Cline remains open source under the Apache 2.0 license, with its source code and documentation available on GitHub."
+    },
+    {
+      "headline": "Claude Code adds subscriptions to MCP server events",
+      "description": "Claude Code 2.1.349 adds subscribing to events from MCP servers as an opt-in beta on Pro, Max and Ultra. It also adds a sign-in prompt when an MCP server or claude.ai connector asks for authentication during a tool call, and a built-in Claude Platform plugin that searches the Claude API docs.",
+      "source_name": "Claude Code changelog (Anthropic)",
+      "url": "https://code.claude.com/docs/en/changelog",
+      "date": "2026-12-16",
+      "category": "harness",
+      "breakthrough": false,
+      "also_covered_by": [],
+      "figure": null,
+      "evidence": "Added subscribing to events from MCP servers (opt-in beta on Pro, Max and Ultra). Added a sign-in prompt when an MCP server or a claude.ai connector asks for authentication during a tool call"
+    },
+    {
+      "headline": "Zyphra ZAYA1.5-8B drafts with diffusion, verifies autoregressively",
+      "description": "Zyphra released ZAYA1.5-8B-Diffusion, an 8.8B-parameter MoE with 1.3B active parameters. One set of weights drafts tokens with masked diffusion and verifies them autoregressively. It scores 61.1% on SWE-bench Verified, and Zyphra says it decodes up to 2.1x faster with the same output distribution.",
+      "source_name": "Zyphra",
+      "url": "https://www.zyphra.com/our-work/zaya1.5-8b-diffusion",
+      "date": "2026-12-10",
+      "category": "model-development",
+      "breakthrough": true,
+      "also_covered_by": [
+        "https://www.nocode.mba/ai-release-tracker/2026/12"
+      ],
+      "figure": {
+        "title": "Diffusion drafting",
+        "stat": "2.1x",
+        "label": "faster decoding, same outputs"
+      },
+      "evidence": "A single set of weights both drafts a block of tokens with masked diffusion and verifies it autoregressively ... it decodes up to 2.1 times faster than running autoregressively, with the same output distribution"
+    },
+    {
+      "headline": "Aleph Alpha's Bienenelfe-Mini: 0.65B-active MoE trained on 10T tokens",
+      "description": "Aleph Alpha released Bienenelfe-Mini, an English-German reasoning MoE with 11.9B total and 0.65B active parameters. It was pre-trained on 10T tokens, trained to a 256k context, and post-trained with a reward for abstaining on closed-book QA. Aleph Alpha says it is a research model, not meant for production.",
+      "source_name": "Aleph Alpha",
+      "url": "https://aleph-alpha.com/en/blog/bienenelfe-mini",
+      "date": "2026-12-12",
+      "category": "model-development",
+      "breakthrough": true,
+      "also_covered_by": [
+        "https://www.nocode.mba/ai-release-tracker/2026/12"
+      ],
+      "figure": {
+        "title": "Overall score, post-trained",
+        "unit": "%",
+        "bars": [
+          {
+            "label": "Bienenelfe-Mini",
+            "value": 65.5
+          },
+          {
+            "label": "Qwen3.5 4B",
+            "value": 59.4
+          },
+          {
+            "label": "MiniCPM5 2B",
+            "value": 57.7
+          }
+        ]
+      },
+      "evidence": "an English-German reasoning Mixture-of-Experts (MoE) model with 11.9B total and 0.65B active parameters. ... We took its pre-training to 10T tokens, about three times the tokens per parameter of Bienenelfe 1.0,"
+    },
+    {
+      "headline": "WikiTrace makes agents check their memories before using them",
+      "description": "KAIST and DeepAuto.ai researchers built WikiTrace, a memory backend that stores an agent's actions and their results. Before the agent acts on a stored insight, it checks the insight against the trace behind it. On PlanCraft, the WikiTrace agent succeeded 81.3% of the time, versus 73% with insights only.",
+      "source_name": "DeepLearning.AI, The Batch",
+      "url": "https://www.deeplearning.ai/the-batch/an-agents-memories-are-its-choices",
+      "date": "2026-12-11",
+      "category": "memory",
+      "breakthrough": true,
+      "also_covered_by": [
+        "https://www.deeplearning.ai/the-batch/issue-383"
+      ],
+      "figure": {
+        "type": "compare",
+        "title": "PlanCraft success rate",
+        "left": {
+          "value": "73%",
+          "label": "Insights only"
+        },
+        "right": {
+          "value": "81.3%",
+          "label": "WikiTrace: insight checked against its trace"
+        },
+        "change": "+8.3 pts",
+        "note": "KAIST and DeepAuto.ai"
+      },
+      "evidence": "the agent with WikiTrace (81.3 percent success rate) outperformed the agent with insights only (73 percent success rate)"
+    },
+    {
+      "headline": "WorkMem keeps long-horizon agents' memory in a temporal graph",
+      "description": "WorkMem stores workspace records in a temporal graph and uses hierarchical replay to turn them into memory that links back to its sources. The authors also built ProjectBench from 12 months of workspace records. WorkMem beats the strongest ProjectBench baseline by 16.16 percentage points.",
+      "source_name": "arXiv",
+      "url": "https://arxiv.org/abs/2612.20547",
+      "date": "2026-12-13",
+      "category": "memory",
+      "breakthrough": true,
+      "also_covered_by": [],
+      "figure": {
+        "type": "flow",
+        "title": "How WorkMem builds memory",
+        "steps": [
+          "Workspace records",
+          "Stored in a temporal graph",
+          "Hierarchical replay",
+          "Memory that links back to its sources"
+        ],
+        "result": "+16.16 pp over the strongest ProjectBench baseline"
+      },
+      "evidence": "exceeding the strongest ProjectBench baseline by 16.16 percentage points in weighted score"
+    },
+    {
+      "headline": "ActiViM: agents learn when to drop history and reread it",
+      "description": "ActiViM keeps summaries and an archive directory in the agent's context and stores the full details in external visual archives. The agent decides when to remove history from its input and when to reread it. Online GRPO trains the agent and the compressor together, rewarding task success and penalizing cumulative token cost.",
+      "source_name": "arXiv",
+      "url": "https://arxiv.org/abs/2612.18158",
+      "date": "2026-12-11",
+      "category": "memory",
+      "breakthrough": false,
+      "also_covered_by": [],
+      "figure": {
+        "type": "exchange",
+        "title": "The agent chooses what to keep in view",
+        "left": {
+          "title": "Agent's context",
+          "lines": [
+            "summaries",
+            "archive directory"
+          ]
+        },
+        "right": {
+          "title": "Visual archives",
+          "lines": [
+            "full details, stored outside"
+          ]
+        },
+        "top": "drops history",
+        "bottom": "rereads details",
+        "note": "Online GRPO: rewards success, penalizes token cost"
+      },
+      "evidence": "lets the agent choose when to remove selected history from its input and when to read its details again ... online GRPO jointly trains the agent and compressor"
+    },
+    {
+      "headline": "PESTO trains a 27B model to guide research using AI papers",
+      "description": "Researchers including Aviral Kumar and Ruslan Salakhutdinov introduce PESTO. It splits published AI papers into research tasks, such as finding gaps or designing experiments, and scores answers with rubric rewards. A 27B model trained with SFT and then RL improves on held-out research tasks.",
+      "source_name": "arXiv",
+      "url": "https://arxiv.org/abs/2612.15445",
+      "date": "2026-12-09",
+      "category": "research",
+      "breakthrough": false,
+      "also_covered_by": [],
+      "figure": {
+        "type": "flow",
+        "title": "How PESTO trains a research guide",
+        "steps": [
+          "Published AI papers",
+          "Split into research tasks: find gaps, design experiments",
+          "Answers scored with rubric rewards",
+          "27B model: SFT, then RL"
+        ],
+        "result": "Improves on held-out research tasks"
+      },
+      "evidence": "Training improves performance on held-out research tasks and transfers to more open-ended settings"
+    }
+  ],
+  "discovery": [
+    {
+      "headline": "DeepMind's AlphaFold Kinome maps which kinases tag which proteins",
+      "description": "Google DeepMind released AlphaFold Kinome, built on AlphaFold 3. It predicts which of the 372 active human serine and threonine kinases add phosphate tags to which protein sites. Without training on yeast data, it ranked the true kinase at a median of 4 across 109 fission yeast kinases. Over 150 million predictions are free for research.",
+      "source_name": "Google DeepMind",
+      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "date": "2026-12-10",
+      "area": "AI for science (biology)",
+      "category": "science",
+      "breakthrough": true,
+      "also_covered_by": [
+        "https://mindandmachineweekly.substack.com/p/mind-and-machine-weekly-13-december"
+      ],
+      "figure": {
+        "title": "Unseen yeast kinases",
+        "stat": "4th of 109",
+        "label": "median rank of the true kinase"
+      },
+      "evidence": "we evaluated it on unseen human sites against all 372 active human serine and threonine kinases ... releasing more than 150 million kinase signaling predictions across six species"
+    },
+    {
+      "headline": "MatterGen2 designs stable crystals with up to 100 atoms",
+      "description": "A 24-author arXiv preprint presents MatterGen2, a diffusion model for inorganic materials. It was trained on 3.8 times as many structures as MatterGen, has ten times as many parameters, and generates structures almost 70 times faster. On average, 20% of its larger structures meet stability, uniqueness and novelty criteria.",
+      "source_name": "arXiv",
+      "url": "https://arxiv.org/abs/2612.17224",
+      "date": "2026-12-10",
+      "area": "AI for science (materials)",
+      "category": "research",
+      "breakthrough": false,
+      "also_covered_by": [
+        "https://mindandmachineweekly.substack.com/p/mind-and-machine-weekly-13-december"
+      ],
+      "figure": {
+        "type": "bars",
+        "title": "MatterGen2 against MatterGen",
+        "unit": "x",
+        "bars": [
+          {
+            "label": "Training structures",
+            "value": 3.8
+          },
+          {
+            "label": "Parameters",
+            "value": 10
+          },
+          {
+            "label": "Generation speed (almost)",
+            "value": 70
+          }
+        ],
+        "note": "On average, 20% of larger structures are stable, unique and novel"
+      },
+      "evidence": "a diffusion model for generating highly symmetric structures with up to 100 atoms ... on average, 20% meet our stability, uniqueness, and novelty criteria"
+    },
+    {
+      "headline": "Hygon unveils 290-billion-transistor AI accelerator to rival GB300",
+      "description": "Hygon and Sugon introduced the DCU-4G platform at HAIC 2026 in Beijing. The quad-chiplet S4000 has 290 billion transistors, 288 GB memory and a 3,000W TDP. Nvidia's B300 keeps a 6.49x performance-per-watt lead in FP4. Sugon admits its performance estimates reflect ideal conditions.",
+      "source_name": "Tom's Hardware",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/hygon-unveils-290-billion-transistor-ai-accelerator-claims-up-to-70-percent-of-the-performance-of-gb300-at-the-cost-of-efficiency-nvidia-retains-6-49x-performance-per-watt-lead-in-fp4-operations",
+      "date": "2026-12-16",
+      "area": "AI hardware",
+      "category": "hardware",
+      "breakthrough": false,
+      "also_covered_by": [
+        "https://www.newskart.com/chinas-hygon-dcu-4g-is-here-a-chiplet-ai-accelerator-built-for-bigger-models/"
+      ],
+      "figure": {
+        "title": "Nvidia B300 perf-per-watt lead over S4000",
+        "unit": "x",
+        "bars": [
+          {
+            "label": "FP8",
+            "value": 4.33
+          },
+          {
+            "label": "FP4",
+            "value": 6.49
+          }
+        ]
+      },
+      "evidence": "The top-of-the-range quad-chiplet DCU-4G S4000 contains 290 billion transistors. Sugon admits that its performance estimates reflect ideal conditions."
+    },
+    {
+      "headline": "Microsoft urges Congress to pass an AI safety law in early 2027",
+      "description": "Microsoft President Brad Smith asked Congress to pass comprehensive, bipartisan AI safety legislation in the first half of 2027. His five steps include legal limits on the most dangerous capabilities, government evaluations of frontier models before release, cloud know-your-customer rules, critical-incident reporting and international cooperation.",
+      "source_name": "Microsoft On the Issues",
+      "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
+      "date": "2026-12-08",
+      "area": "AI policy and government",
+      "category": "government-or-provider",
+      "breakthrough": false,
+      "also_covered_by": [
+        "https://mindandmachineweekly.substack.com/p/mind-and-machine-weekly-13-december"
+      ],
+      "figure": null,
+      "evidence": "Put simply, technology is moving faster than our collective ability to keep the public safe."
+    },
+    {
+      "headline": "TRACE Act would make AI hubs register users of foreign hacking models",
+      "description": "Reps. Josh Gottheimer and John Moolenaar introduced the bipartisan TRACE Act. It would require open-source platforms such as Hugging Face and GitHub to register anyone who uploads or downloads powerful AI models, agents and hacking tools developed by foreign adversaries, including China. It is a proposal, not law.",
+      "source_name": "Office of Rep. Josh Gottheimer",
+      "url": "https://gottheimer.house.gov/posts/release-gottheimer-moolenaar-introduce-bipartisan-legislation-to-stop-cybercriminals-from-using-open-source-ai-hacking-tools",
+      "date": "2026-12-09",
+      "area": "AI security and policy",
+      "category": "security",
+      "breakthrough": false,
+      "also_covered_by": [
+        "https://mindandmachineweekly.substack.com/p/mind-and-machine-weekly-13-december"
+      ],
+      "figure": {
+        "type": "cast",
+        "title": "Who the bill touches",
+        "center": "TRACE Act",
+        "around": [
+          {
+            "role": "sponsor",
+            "name": "Rep. Josh Gottheimer"
+          },
+          {
+            "role": "sponsor",
+            "name": "Rep. John Moolenaar"
+          },
+          {
+            "role": "must register users",
+            "name": "Hugging Face, GitHub"
+          },
+          {
+            "role": "covers",
+            "name": "foreign adversaries' AI"
+          },
+          {
+            "role": "status",
+            "name": "proposal, not law"
+          }
+        ]
+      },
+      "evidence": "The TRACE Act requires American platforms that distribute AI models to know their customers."
+    }
+  ],
+  "apps": [
+    {
+      "name": "Freebuff",
+      "maker": "Freebuff",
+      "line": "Free AI coding tool paid for by ads; raised $13.3M Series A, 1M+ users.",
+      "source_name": "SiliconANGLE",
+      "url": "https://siliconangle.com/2026/12/15/after-almost-folding-freebuff-gets-a-second-lease-on-life-with-13-3m-in-funding/",
+      "date": "2026-12-15",
+      "evidence": "a totally free-to-use AI coding tool that's paid for through targeted advertising and powered by open-weight models."
+    },
+    {
+      "name": "Instinct",
+      "maker": "Instinct",
+      "line": "Personal AI agent launches its own Android app and RCS ahead of WhatsApp removal.",
+      "source_name": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+      "date": "2026-12-10",
+      "evidence": "He added that the startup has released an Android app and is offering early access to a test version of an iOS app."
+    },
+    {
+      "name": "Muse for Small Business",
+      "maker": "Meta",
+      "line": "Agent connects business tools to draft posts and replies, launched in Australia.",
+      "source_name": "Meta Newsroom",
+      "url": "https://about.fb.com/news/2026/12/muse-for-small-business-launches-in-australia/",
+      "date": "2026-12-10",
+      "evidence": "Muse helps you see what's working, put new ideas into practice and reach more customers."
+    },
+    {
+      "name": "AI Clearing",
+      "maker": "AI Clearing",
+      "line": "AI checks infrastructure construction progress from drone and site data; raised $32M Series B.",
+      "source_name": "MENAFN",
+      "url": "https://menafn.com/1112119394/AI-Clearing-Raises-32-Million-Series-B-To-Scale-Its-AI-Native-Platform-For-The-Global-Infrastructure-Buildout",
+      "date": "2026-12-15",
+      "evidence": "Unlike incumbent tools designed for building construction, AI Clearing is purpose-built for infrastructure."
+    },
+    {
+      "name": "Click",
+      "maker": "MementoAI",
+      "line": "Phone AI agent operates your installed apps using existing logins, like ordering food.",
+      "source_name": "Digital Today",
+      "url": "https://www.digitaltoday.co.kr/cn/view/134491/mementoai-unveils-click-mobile-use-based-ai-agent-usable-without-entering-login-details",
+      "date": "2026-12-03",
+      "evidence": "Click can call the apps the user is already logged into, without entering or storing account details (translated from the Chinese page)."
+    }
+  ]
+}

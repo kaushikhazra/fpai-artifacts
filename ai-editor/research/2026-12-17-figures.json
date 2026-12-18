@@ -1,0 +1,305 @@
+{
+  "https://arxiv.org/abs/2612.15445": {
+    "type": "flow",
+    "title": "How PESTO trains a research guide",
+    "steps": [
+      "Published AI papers",
+      "Split into research tasks: find gaps, design experiments",
+      "Answers scored with rubric rewards",
+      "27B model: SFT, then RL"
+    ],
+    "result": "Improves on held-out research tasks"
+  },
+  "https://arxiv.org/abs/2612.20547": {
+    "type": "flow",
+    "title": "How WorkMem builds memory",
+    "steps": [
+      "Workspace records",
+      "Stored in a temporal graph",
+      "Hierarchical replay",
+      "Memory that links back to its sources"
+    ],
+    "result": "+16.16 pp over the strongest ProjectBench baseline"
+  },
+  "https://www.warcrafttavern.com/news/future-pirate-themed-10-player-raid-teased-for-wow-forever/": {
+    "type": "ledger",
+    "title": "What the teaser showed",
+    "rows": [
+      [
+        "Raid size",
+        "10 players"
+      ],
+      [
+        "Setting",
+        "resembles Booty Bay"
+      ],
+      [
+        "Seen",
+        "pirates, parrots, a hydra"
+      ],
+      [
+        "Also seen",
+        "water elementals"
+      ],
+      [
+        "Spring roadmap",
+        "2 new raids"
+      ]
+    ],
+    "note": "Warcraft Tavern: likely one of the spring raids"
+  },
+  "https://www.deeplearning.ai/the-batch/an-agents-memories-are-its-choices": {
+    "type": "compare",
+    "title": "PlanCraft success rate",
+    "left": {
+      "value": "73%",
+      "label": "Insights only"
+    },
+    "right": {
+      "value": "81.3%",
+      "label": "WikiTrace: insight checked against its trace"
+    },
+    "change": "+8.3 pts",
+    "note": "KAIST and DeepAuto.ai"
+  },
+  "https://blizzardwatch.com/2026/12/03/the-first-three-world-of-warcraft-forever-raids-launch-on-december-9-heres-where-to-find-the-entrances/": {
+    "type": "bars",
+    "title": "Raid group size (players)",
+    "unit": "",
+    "bars": [
+      {
+        "label": "Barrow Deeps",
+        "value": 10
+      },
+      {
+        "label": "Hyjal Summit",
+        "value": 20
+      },
+      {
+        "label": "Onyxia's Lair",
+        "value": 40
+      }
+    ],
+    "note": "Opened Dec 9, 3pm Pacific; only Onyxia's Lair needs attunement"
+  },
+  "https://claude.dev/blog/unhobbling-agent-harnesses/": {
+    "type": "bars",
+    "title": "Cost added per ticket, no accuracy gain",
+    "unit": "%",
+    "bars": [
+      {
+        "label": "Reviewer on every tool call",
+        "value": 89
+      },
+      {
+        "label": "Re-lookup ritual",
+        "value": 23
+      }
+    ],
+    "note": "Claude Code cut over 80% of its system prompt, no measurable loss"
+  },
+  "https://arxiv.org/abs/2612.18158": {
+    "type": "exchange",
+    "title": "The agent chooses what to keep in view",
+    "left": {
+      "title": "Agent's context",
+      "lines": [
+        "summaries",
+        "archive directory"
+      ]
+    },
+    "right": {
+      "title": "Visual archives",
+      "lines": [
+        "full details, stored outside"
+      ]
+    },
+    "top": "drops history",
+    "bottom": "rereads details",
+    "note": "Online GRPO: rewards success, penalizes token cost"
+  },
+  "https://www.infoq.com/news/2026/12/aws-tokenomics-agent/": {
+    "type": "layers",
+    "title": "Two planes",
+    "layers": [
+      {
+        "title": "Application plane",
+        "text": "multi-agent app on Amazon Bedrock AgentCore"
+      },
+      {
+        "title": "Cost control plane, 5 patterns",
+        "text": "budgets per user, per agent and per session"
+      }
+    ],
+    "between": [
+      "a hook before each model call"
+    ],
+    "note": "AWS publishes no savings figures for the sample app"
+  },
+  "https://www.warcrafttavern.com/forever/news/raid-gear-is-getting-buffed-in-wow-forever/": {
+    "type": "timeline",
+    "title": "Raid loot buff",
+    "events": [
+      {
+        "date": "Dec 12",
+        "text": "Blizzard plans higher stats on most raid loot"
+      },
+      {
+        "date": "Dec 14",
+        "text": "changes expected; keep the drops you have"
+      }
+    ],
+    "note": "Early bosses: better utility. Later bosses: modest item level increases"
+  },
+  "https://sakana.ai/sakana-code-release/": {
+    "type": "cast",
+    "title": "Every part is a plugin",
+    "center": "Sakana Code harness",
+    "around": [
+      {
+        "role": "plugin",
+        "name": "Control loop"
+      },
+      {
+        "role": "plugin",
+        "name": "Toolset"
+      },
+      {
+        "role": "plugin",
+        "name": "Middleware"
+      },
+      {
+        "role": "plugin",
+        "name": "UI"
+      },
+      {
+        "role": "paired model",
+        "name": "Fugu Max v2"
+      }
+    ]
+  },
+  "https://www.warcrafttavern.com/forever/news/new-short-story-for-wow-forever-the-road-to-eternity/": {
+    "type": "cast",
+    "title": "Who made the tale",
+    "center": "The Road to Eternity",
+    "around": [
+      {
+        "role": "told by",
+        "name": "Wild King Blackthorne"
+      },
+      {
+        "role": "written by",
+        "name": "Jonathan Maberry"
+      },
+      {
+        "role": "narrated by",
+        "name": "Robbie Daymond"
+      },
+      {
+        "role": "his forces hold",
+        "name": "Hyjal Summit"
+      },
+      {
+        "role": "for",
+        "name": "WoW Forever"
+      }
+    ]
+  },
+  "https://www.devopschat.co/articles/mainstream-harnesses-have-grown-heavy-microsoft-open-sourced-a-bash-only-agent-that-outscores-claude-code-and-codex": {
+    "type": "ledger",
+    "title": "Freehand at a glance",
+    "rows": [
+      [
+        "Tools",
+        "Bash only"
+      ],
+      [
+        "Installs from",
+        "PyPI"
+      ],
+      [
+        "Benchmarks",
+        "5"
+      ],
+      [
+        "Average score",
+        "beat first-party harnesses"
+      ],
+      [
+        "Cost per task",
+        "about 47% lower"
+      ]
+    ],
+    "note": "First-party harnesses, per the coverage: Claude Code and Codex"
+  },
+  "https://gottheimer.house.gov/posts/release-gottheimer-moolenaar-introduce-bipartisan-legislation-to-stop-cybercriminals-from-using-open-source-ai-hacking-tools": {
+    "type": "cast",
+    "title": "Who the bill touches",
+    "center": "TRACE Act",
+    "around": [
+      {
+        "role": "sponsor",
+        "name": "Rep. Josh Gottheimer"
+      },
+      {
+        "role": "sponsor",
+        "name": "Rep. John Moolenaar"
+      },
+      {
+        "role": "must register users",
+        "name": "Hugging Face, GitHub"
+      },
+      {
+        "role": "covers",
+        "name": "foreign adversaries' AI"
+      },
+      {
+        "role": "status",
+        "name": "proposal, not law"
+      }
+    ]
+  },
+  "https://arxiv.org/abs/2612.17224": {
+    "type": "bars",
+    "title": "MatterGen2 against MatterGen",
+    "unit": "x",
+    "bars": [
+      {
+        "label": "Training structures",
+        "value": 3.8
+      },
+      {
+        "label": "Parameters",
+        "value": 10
+      },
+      {
+        "label": "Generation speed (almost)",
+        "value": 70
+      }
+    ],
+    "note": "On average, 20% of larger structures are stable, unique and novel"
+  },
+  "https://www.warcrafttavern.com/forever/news/barrow-deeps-hyjal-summit-raid-nerfs-wow-forever-hotfixes-for-december-10/": {
+    "type": "ledger",
+    "title": "December 10 hotfixes",
+    "rows": [
+      [
+        "Enemy melee damage",
+        "-25%"
+      ],
+      [
+        "Chillhowl health",
+        "-20%"
+      ],
+      [
+        "Elder Tangleclaw health",
+        "-20%"
+      ],
+      [
+        "Anara Chillwind health",
+        "-20%"
+      ]
+    ],
+    "note": "A day after the raids opened, in both new raids"
+  }
+}

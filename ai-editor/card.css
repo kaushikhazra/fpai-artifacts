@@ -1,0 +1,225 @@
+/* The quest card: aged paper, printed rarity border, parchment face. */
+
+/* ---------- Rarity: the frame colour ---------- */
+/* muted, aged pigments: hi/mid/lo sit close together for low contrast */
+/* ~30% more saturated than the first aged palette; grey stays neutral, just stronger */
+.card { --hi: #8e8c88; --mid: #696763; --lo: #45433f; --glow: transparent; }
+.card[data-rarity="uncommon"]  { --hi: #7e9058; --mid: #5d703f; --lo: #42502d; }
+.card[data-rarity="rare"]      { --hi: #826695; --mid: #634d75; --lo: #473855; }
+.card[data-rarity="legendary"] { --hi: #a4624a; --mid: #834430; --lo: #5d3021; }
+
+/* ---------- The card: thick old paper with a printed border ---------- */
+.card {
+  position: relative;
+  width: 440px; height: 640px;
+  padding: 18px;
+  box-sizing: border-box;
+  /* where the ink has rubbed off: noise turned into an alpha mask */
+  --rubbed: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='r'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.09' numOctaves='4' seed='4'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -6 0 0 0 4.4'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23r)'/%3E%3C/svg%3E");
+}
+/* the card stock: aged paper, foxed and darker at the edges, edges worn rough */
+.card::before {
+  content: ""; position: absolute; inset: 0; z-index: 0;
+  border-radius: 7px;
+  background-color: #cfbc93;
+  background-image:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .35 0 0 0 0 .25 0 0 0 0 .12 0 0 0 .5 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"),
+    radial-gradient(circle at 8% 94%, rgba(120,80,35,.25) 0 6%, transparent 12%),
+    radial-gradient(circle at 93% 6%, rgba(120,80,35,.2) 0 5%, transparent 10%),
+    radial-gradient(ellipse at center, rgba(255,245,220,.25) 0 60%, rgba(110,75,35,.45) 100%);
+  background-blend-mode: multiply, normal, normal, normal;
+  box-shadow: inset 0 0 10px rgba(100,65,30,.45);
+  /* rough edge, then the paper's thickness, then its shadow on the table */
+  filter: url(#weather)
+          drop-shadow(0 2px 0 #8c7650)
+          drop-shadow(0 12px 18px rgba(0,0,0,.5));
+}
+/* the printed outer border: rarity ink on the paper, rubbed thin in places */
+.card::after {
+  content: ""; position: absolute; inset: 7px; z-index: 0;
+  border: 8px solid var(--mid);
+  border-radius: 3px;
+  box-shadow: inset 0 0 0 1px var(--lo);
+  mix-blend-mode: multiply; opacity: .9;
+  -webkit-mask-image: var(--rubbed); mask-image: var(--rubbed);
+  pointer-events: none;
+}
+.card > * { position: relative; z-index: 1; }
+
+/* ---------- Card number: a printed cartouche on the top border ---------- */
+.card > .card-number {
+  position: absolute; z-index: 2;
+  top: 2px; left: 50%; transform: translateX(-50%);
+  padding: 1px 14px 2px;
+  font-family: "Palatino Linotype", "Book Antiqua", Palatino, Georgia, serif;
+  font-size: 15px; font-variant: small-caps; letter-spacing: 1.5px;
+  color: #4a3520;
+  background: #d3c199;
+  border: 1px solid rgba(74,53,32,.55);
+  outline: 1px solid rgba(74,53,32,.3); outline-offset: 2px;
+  border-radius: 2px;
+  box-shadow: inset 0 0 5px rgba(100,65,30,.35);
+}
+.card-number b {
+  font-size: 20px; font-weight: bold; letter-spacing: 0;
+  /* full-height digits: Palatino's are old-style and read small */
+  font-family: "Book Antiqua", "Times New Roman", serif;
+  vertical-align: -1px;
+}
+/* gap between the two printed borders: bare paper */
+.channel {
+  position: relative; height: 100%;
+  padding: 4px; box-sizing: border-box;
+}
+/* the printed inner border: a thin rarity line */
+.inner-frame {
+  position: relative; height: 100%;
+  padding: 3px; box-sizing: border-box;
+}
+.inner-frame::before {
+  content: ""; position: absolute; inset: 0;
+  border: 3px solid var(--mid);
+  mix-blend-mode: multiply; opacity: .85;
+  -webkit-mask-image: var(--rubbed); mask-image: var(--rubbed);
+  -webkit-mask-position: 37px 61px; mask-position: 37px 61px;
+  pointer-events: none;
+}
+/* ---------- Parchment ---------- */
+.face {
+  position: relative; height: 100%;
+  border-radius: 2px;
+  overflow: hidden;
+  background-color: #dcc79b;
+  background-image:
+    /* burnt, darker edges */
+    radial-gradient(ellipse at center, rgba(255,246,220,.55) 0%, rgba(255,240,200,0) 55%, rgba(120,80,30,.35) 100%),
+    /* age stains */
+    radial-gradient(circle at 18% 72%, rgba(140,95,40,.18) 0 9%, transparent 16%),
+    radial-gradient(circle at 82% 22%, rgba(140,95,40,.14) 0 7%, transparent 13%),
+    radial-gradient(circle at 65% 88%, rgba(120,80,30,.12) 0 5%, transparent 10%);
+  box-shadow: inset 0 0 0 1px rgba(0,0,0,.5), inset 0 0 28px rgba(90,55,20,.55);
+}
+/* paper fibre: SVG noise laid over the parchment */
+.face::before {
+  content: ""; position: absolute; inset: 0; pointer-events: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .35 0 0 0 0 .24 0 0 0 0 .1 0 0 0 .55 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  mix-blend-mode: multiply; opacity: .55;
+}
+/* long fibres and creases */
+.face::after {
+  content: ""; position: absolute; inset: 0; pointer-events: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='600'%3E%3Cfilter id='f'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.012 .09' numOctaves='2' seed='7'/%3E%3CfeColorMatrix values='0 0 0 0 .4 0 0 0 0 .27 0 0 0 0 .1 0 0 0 .5 -.12'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23f)'/%3E%3C/svg%3E");
+  background-size: 100% 100%;
+  mix-blend-mode: multiply; opacity: .6;
+}
+.content {
+  position: relative; z-index: 1; height: 100%;
+  box-sizing: border-box; padding: 20px 22px 16px;
+  display: flex; flex-direction: column;
+  /* lettering: an old book face, inked brown */
+  font-family: "Palatino Linotype", "Book Antiqua", Palatino, Georgia, serif;
+  color: #4a3520;
+}
+
+/* ---------- Infographic panel ---------- */
+.infographic {
+  position: relative;
+  height: 200px; flex: none;
+  border: 2px solid #5a3a1a;
+  outline: 1px solid #5a3a1a; outline-offset: 3px;
+  background:
+    radial-gradient(ellipse at center, rgba(255,248,225,.5), rgba(160,115,55,.25));
+  box-shadow: inset 0 0 18px rgba(90,55,20,.45);
+}
+.infographic svg { display: block; width: 100%; height: 100%; }
+.infographic text { font-family: inherit; fill: #3a2410; }
+
+/* ---------- Description ---------- */
+.title {
+  margin: 16px 0 2px;
+  text-align: center;
+  font-size: 20px; line-height: 1.15;
+  font-variant: small-caps; letter-spacing: 1px;
+  color: #2a1608;
+  text-shadow: 0 1px 0 rgba(255,245,215,.6);
+}
+.rule {
+  display: block; width: 70%; height: 12px; margin: 2px auto 8px;
+}
+.description {
+  margin: 0;
+  font-size: 14px; line-height: 1.45;
+  text-align: justify; hyphens: auto;
+}
+.description::first-letter {
+  float: left;
+  font-size: 44px; line-height: .85;
+  padding: 4px 6px 0 0;
+  color: var(--lo);
+  font-weight: bold;
+  text-shadow: 1px 1px 0 rgba(255,245,215,.7), 0 0 1px var(--mid);
+}
+
+/* ---------- Source ---------- */
+.source {
+  margin-top: 12px;
+  display: flex; align-items: center; gap: 8px;
+  font-size: 12.5px; font-style: italic;
+  color: #5a3a1a;
+}
+.source svg { width: 20px; height: 20px; flex: none; }
+.source a { color: #3a2410; text-decoration: none; border-bottom: 1px dotted #5a3a1a; font-style: normal; font-variant: small-caps; letter-spacing: .5px; }
+
+/* ---------- Bottom row ---------- */
+.footer {
+  margin-top: auto;
+  display: flex; align-items: flex-end; justify-content: space-between;
+}
+
+/* Similarity: how close the story is to the reader's taste */
+.similarity {
+  position: relative;
+  width: 104px; padding: 6px 8px 7px;
+  text-align: center;
+  border: 2px solid rgba(74,53,32,.75);
+  outline: 1px solid rgba(74,53,32,.5); outline-offset: 2px;
+  border-radius: 3px;
+  background: linear-gradient(#e2d3ad, #cdb88e);
+  box-shadow: inset 0 0 8px rgba(90,55,20,.35);
+}
+.similarity .label {
+  display: block;
+  font-size: 9.5px; letter-spacing: 1.6px; text-transform: uppercase;
+  color: #5a3a1a;
+}
+.similarity .value {
+  display: block;
+  font-size: 26px; line-height: 1.05; font-weight: bold;
+  color: var(--lo);
+  text-shadow: 0 1px 0 rgba(255,245,215,.8);
+}
+.similarity .value small { font-size: 14px; }
+/* five pips, filled to the score */
+.pips { display: flex; justify-content: center; gap: 4px; margin-top: 3px; }
+.pips i {
+  width: 9px; height: 9px; transform: rotate(45deg);
+  border: 1px solid #3a2410; background: rgba(255,245,215,.5);
+}
+.pips i.on { background: radial-gradient(circle at 30% 30%, var(--hi), var(--mid) 60%, var(--lo)); }
+
+/* Tag icon: what kind of news this is */
+.tag { display: flex; flex-direction: column; align-items: center; }
+.tag svg { width: 74px; height: 74px; filter: drop-shadow(0 1px 1px rgba(0,0,0,.25)); }
+.tag .tag-name {
+  margin-top: -4px;
+  padding: 1px 8px;
+  font-size: 9.5px; letter-spacing: 1.4px; text-transform: uppercase;
+  color: #e3d5b4;
+  background: linear-gradient(var(--mid), var(--lo));
+  border: 1px solid rgba(40,28,18,.6);
+  border-radius: 2px;
+  clip-path: polygon(0 0, 100% 0, 94% 50%, 100% 100%, 0 100%, 6% 50%);
+  padding-left: 12px; padding-right: 12px;
+}
+
+.rune-glow { opacity: .35; }
