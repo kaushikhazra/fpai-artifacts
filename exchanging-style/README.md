@@ -1,6 +1,6 @@
 # Exchanging Style
 
-How an AI learned to read one person's hand-drawn pages, built live in the episode *Exchanging Style* (link to follow when it is published).
+How an AI learned to read one person's hand-drawn pages, built live in the episode [*Exchanging Style: My AI Learned How I Doodle*](https://youtu.be/xshuPQUPePA).
 
 ![The user's legend](pages/02-legend.jpg)
 
