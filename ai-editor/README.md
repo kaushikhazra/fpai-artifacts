@@ -1,6 +1,6 @@
 # AI Editor
 
-A personal news editor, built live in the episode *AI Editor* (link to follow when it is published).
+A personal news editor, built live in the episode [*AI Editor*](https://youtu.be/Oxt9UBGyYVo).
 
 The AI reads the news for one reader. It keeps a profile of what the reader likes and dislikes, scores every story it finds against that taste, and shows the best ones as numbered fantasy quest cards. The reader reacts to a card with a like or a dislike, and the next deck is a little closer to what they meant.
 
@@ -42,11 +42,13 @@ Every fact on a card comes from a page the AI actually opened. Each story keeps 
 ## Run it
 
 ```
-python -m venv .venv
-.venv/Scripts/python.exe -m pip install -r requirements.txt     # Windows; on Linux and macOS: .venv/bin/python
-.venv/Scripts/python.exe build_deck.py research/2026-12-17.json
-.venv/Scripts/python.exe -m http.server 8765
+python3 -m venv .venv
+.venv/bin/python -m pip install -r requirements.txt
+.venv/bin/python build_deck.py research/2026-12-17.json
+.venv/bin/python -m http.server 8765
 ```
+
+On Windows, use `python -m venv .venv` and run the scripts with `.venv\Scripts\python.exe` instead of `.venv/bin/python`.
 
 Then open `http://127.0.0.1:8765/deck.html`. The first run downloads a small embedding model (`BAAI/bge-small-en-v1.5`, CPU only) into `~/.ai-editor/models`; set `AI_EDITOR_MODEL_CACHE` to put it elsewhere.
 
